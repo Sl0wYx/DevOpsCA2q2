@@ -1,7 +1,7 @@
 name: Bash change tracker
 on:
   push: 
-    branches: [ main ]
+    branches: [ bash-ci ]
     paths:
       - "**.sh"
 
