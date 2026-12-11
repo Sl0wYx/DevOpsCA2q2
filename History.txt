@@ -1,0 +1,604 @@
+    1  mongosh "mongodb+srv://studentcluster.es5lxej.mongodb.net/" --apiVersion 1 --username x00228801_db_user
+    2  ip a
+    3  ip -a
+    4  iptables
+    5  iptables -h
+    6  iptables -a
+    7  ls
+    8  currentip=$(curl icanhazip.com)
+    9  echo -e "\n\n*********************************************************"
+   10  echo -e "You will need add your current address: $currentip"
+   11  echo "to permitted list on the 'Network Access' page "
+   12  echo "on your MongoDB Atlas page"
+   13  echo -e "*********************************************************\n\n"
+   14  mongodb+srv://x00228801_db_user:<db_password>@studentcluster.es5lxej.mongodb.net/
+   15  echo "30rbBdpGEareen4I" >> db_password
+   16  mongodb+srv://x00228801_db_user:<db_password>@studentcluster.es5lxej.mongodb.net/
+   17  mongodb+srv://x00228801_db_user:30rbBdpGEareen4I@studentcluster.es5lxej.mongodb.net/
+   18  mongosh "mongodb+srv://studentcluster.es5lxej.mongodb.net/" --apiVersion 1 --username x00228801_db_user
+   19  cat db_password 
+   20  mongosh "mongodb+srv://studentcluster.es5lxej.mongodb.net/" --apiVersion 1 --username x00228801_db_user
+   21  currentip=$(curl icanhazip.com)
+   22  echo -e "\n\n*********************************************************"
+   23  echo -e "You will need add your current address: $currentip"
+   24  echo "to permitted list on the 'Network Access' page "
+   25  echo "on your MongoDB Atlas page"
+   26  echo -e "*********************************************************\n\n"
+   27  mongosh "mongodb+srv://studentcluster.es5lxej.mongodb.net/" --apiVersion 1 --username x00228801_db_user
+   28  cat db_password 
+   29  ifconfig
+   30  echo "db.fastway.insertOne( 
+   31   { "_id": 1289938, 
+   32  "driver":"Patrick Duffy" , 
+   33  "yearsService":16,
+   34  "email":"p.duffy@hotmail.com",
+   35  "mobileNo":"08779876583",
+   36  "vehicle":{"model":" Ford Transit","type":"cargo", "roofHeight":"medium","LengthInches":203.8, "cubicCapacity": 360, "weightLimit_lbs":8900},
+   37  "reg":"141D1432213",
+   38  "preferredDeliveryLocations":["Crumlin", "Walkinston", "Clondalkin","Templeogue", "Rathgar"],
+   39  "driverAddress":{ "streetNo": 453 , "street":"Temple Road", "area":"Rathgar", "city":"Dublin", "postCode":6},
+   40  "deliveries": [{"deliveryID":"DE893223", 
+   41                                "type":"domestic", 
+   42                                 "packageWeightlbs":17 ,
+   43                                 "customerName": "Luke Kiernan",
+   44                                 "deliveryDate":new Date("Aug 02, 2024"), 
+   45                                 "deliveryTime":"09:30", 
+   46                                 "deliveryAddress":{ "streetNo": "43", "street":"Woodbrook", "area":"Greenhills", "city":"Dublin", "pcode": 24},
+   47                                 "deliverycharge": 15.00,
+   48                                 "kmsTravelled": 3.6
+   49                              },
+   50                           {"deliveryID":"DE8984433", 
+   51                                "type":"domestic", 
+   52                                 "packageWeightlbs":35.2 , 
+   53                                 "customerName": "Jason Byrne",
+   54                                 "deliveryDate":new Date("Aug 03, 2024"), 
+   55                                 "deliveryTime":"10:30", 
+   56                                 "deliveryAddress":{ "streetNo": 32, "street":"Hillside", "area":"Tallaght", "city":"Dublin"},
+   57                                 "deliverycharge": 35.00,
+   58                                 "kmsTravelled": 7.5
+   59                              },
+   60                           {"deliveryID":"DE894230233", 
+   61                                 "type":"commercial", 
+   62                                 "packageWeightlbs":50 , 
+   63                                 "customerName": "Shop Local",
+   64                                 "deliveryDate":new Date("Aug 03, 2024"), 
+   65                                 "deliveryTime":"11:30", 
+   66                                 "deliveryAddress":{ "street":"Wadileae Road", "area":"Ballyboden", "city":"Co. Dublin"},
+   67                                 "deliverycharge": 25.00,
+   68                                 "kmsTravelled": 7.9
+   69                              },
+   70                           {"deliveryID":"DE7363443", 
+   71                                 "type":"domestic", 
+   72                                 "packageWeightlbs": 5.0 , 
+   73                                 "customerName": "June Hilbrook",
+   74                                 "deliveryDate":new Date("Aug 03, 2024"), 
+   75                                 "deliveryTime":"12:00", 
+   76                                 "deliveryAddress":{ "streetNo": 435,  "street":"North Ave", "area":"Rathmines", "city":"Dublin","pcode": 4},
+   77                                 "deliverycharge": 32.00,
+   78                                 "kmsTravelled": 7.5
+   79                              }]
+   80  });
+   81  db.fastway.insertOne( 
+   82   { "_id": 1237878, 
+   83  "driver":"Harry Styles" , 
+   84  "yearsService":26,
+   85  "email":"harry.styles@outlook.com",
+   86  "mobileNo":"087787878783",
+   87  "vehicle":{"model":" Ford Transit","type":"cargo", "roofHeight":"medium","LengthInches":203.8, "cubicCapacity": 360, "weightLimit_lbs":8900},
+   88  "reg":"181D165353",
+   89  "preferredDeliveryLocations":["Marino","Fairview", "City Centre", "Clontarf", "Howth"],
+   90  "driverAddress":{ "streetNo": 676 , "street":"Howth Road", "area":"Killester", "city":"Dublin", "postCode":5},
+   91  "deliveries": [{"deliveryID":"DE898933", 
+   92                                "type":"domestic", 
+   93                                 "packageWeightlbs":67 ,
+   94                                 "customerName": "Mary Wright",
+   95                                 "deliveryDate":new Date("Aug 01, 2024"), 
+   96                                 "deliveryTime":"10:30", 
+   97                                 "deliveryAddress":{ "streetNo": "89", "street":"The Crescent", "area":"Fairview", "city":"Dublin", "pcode": 3},
+   98                                 "deliverycharge": 25.00,
+   99                                 "kmsTravelled": 5.5
+  100                              },
+  101                           {"deliveryID":"DE878333", 
+  102                                "type":"domestic", 
+  103                                 "packageWeightlbs":25.5 , 
+  104                                 "customerName": "Amy Ward",
+  105                                 "deliveryDate":new Date("Aug 02, 2024"), 
+  106                                 "deliveryTime":"10:30", 
+  107                                 "deliveryAddress":{ "streetNo": 45, "street":"Howth Village", "area":"Howth", "city":"Co. Dublin"},
+  108                                 "deliverycharge": 45.00,
+  109                                 "kmsTravelled": 10.5
+  110                              },
+  111                           {"deliveryID":"DE8993332", 
+  112                                 "type":"commercial", 
+  113                                 "packageWeightlbs":70 , 
+  114                                 "customerName": "Bootstrap Datacomms",
+  115                                 "deliveryDate":new Date("Aug 02, 2024"), 
+  116                                 "deliveryTime":"11:00", 
+  117                                 "deliveryAddress":{ "street":"Unit 4, Baldoyle Industrial Estate", "area":"Baldoyle", "city":"Co. Dublin"},
+  118                                 "deliverycharge": 55.00,
+  119                                 "kmsTravelled": 7.9
+  120                              },
+  121                           {"deliveryID":"DE878443", 
+  122                                 "type":"domestic", 
+  123                                 "packageWeightlbs":4.0 , 
+  124                                 "customerName": "John Dilberto",
+  125                                 "deliveryDate":new Date("Aug 02, 2024"), 
+  126                                 "deliveryTime":"15:00", 
+  127                                 "deliveryAddress":{ "streetNo": 325,  "street":"Collins Ave", "area":"Killester", "city":"Dublin","pcode": 5},
+  128                                 "deliverycharge": 12.00,
+  129                                 "kmsTravelled": 5.5
+  130                              }]
+  131  });
+  132  db.fastway.insertOne( 
+  133   { "_id": 1233347, 
+  134  "driver":"Jim Coleman" , 
+  135  "yearsService":19,
+  136  "email":"jcoleman@gmail.com",
+  137  "mobileNo":"08778783456",
+  138  "vehicle":{"model":"Nissan NV","type":"cargo", "roofHeight":"low","LengthInches":243.8, "cubicCapacity": 382, "weightLimit_lbs":8670},
+  139  "reg":"171D14421",
+  140  "preferredDeliveryLocations":["Fairview", "City Centre", "Druncondra", "Santry"],
+  141  "driverAddress":{ "streetNo": 165, "street":"Santry Demense", "area":"Santry", "city":"Dublin", "postCode":9},
+  142  "deliveries": [{"deliveryID":"DE816830", 
+  143                                "type":"domestic", 
+  144                                 "packageWeightlbs":40 ,
+  145                                 "customerName": "John McCarthy",
+  146                                 "deliveryDate":new Date("Aug 02, 2024"), 
+  147                                 "deliveryTime":"09:30", 
+  148                                 "deliveryAddress":{ "streetNo": "4A", "street":"Marino Mart", "area":"Fairview", "city":"Dublin", "pcode": 3},
+  149                                 "deliverycharge": 15.00,
+  150                                 "kmsTravelled": 3.5
+  151                              },
+  152                           {"deliveryID":"DE814570", 
+  153                                "type":"domestic", 
+  154                                 "packageWeightlbs":14.5 , 
+  155                                 "customerName": "Anna Dempsey",
+  156                                 "deliveryDate":new Date("Aug 02, 2024"), 
+  157                                 "deliveryTime":"10:30", 
+  158                                 "deliveryAddress":{ "streetNo": 145, "street":"Main Street", "area":"Swords", "city":"Co. Dublin"},
+  159                                 "deliverycharge": 30.00,
+  160                                 "kmsTravelled": 9.5
+  161                              },
+  162                           {"deliveryID":"DE8199870", 
+  163                                 "type":"commercial", 
+  164                                 "packageWeightlbs":120 , 
+  165                                 "customerName": "Aer Lingus",
+  166                                 "deliveryDate":new Date("Aug 02, 2024"), 
+  167                                 "deliveryTime":"11:00", 
+  168                                 "deliveryAddress":{ "street":"Hangar 1", "area":"Dublin Airport", "city":"Dublin"},
+  169                                 "deliverycharge": 60.00,
+  170                                 "kmsTravelled": 6.5
+  171                              },
+  172                           {"deliveryID":"DE81998956", 
+  173                                 "type":"commercial", 
+  174                                 "packageWeightlbs":50 , 
+  175                                 "customerName": "Beaumont Hospital",
+  176                                 "deliveryDate":new Date("Aug 02, 2024"), 
+  177                                 "deliveryTime":"16:00", 
+  178                                 "deliveryAddress":{ "street":"Beaumont Road", "area":"Beaumont", "city":"Dublin","pcode": 9},
+  179                                 "deliverycharge": 50.00,
+  180                                 "kmsTravelled": 4.5
+  181                              }]
+  182  });
+  183  db.fastway.insertOne( 
+  184   { "_id": 123337, 
+  185  "driver":"Paul Brady" , 
+  186  "yearsService":27,
+  187  "email":"pBrady@gmail.com",
+  188  "mobileNo":"08778783456",
+  189  "vehicle":{"model":" Ford Transit","type":"cargo", "roofHeight":"low","LengthInches":243.8, "cubicCapacity": 382, "weightLimit_lbs":8670},
+  190  "reg":"171D14421",
+  191  "preferredDeliveryLocations":["Fairview", "City Centre", "Druncondra", "Santry"],
+  192  "driverAddress":{ "streetNo": 165, "street":"Santry Demense", "area":"Santry", "city":"Dublin", "postCode":9},
+  193  "deliveries": [{"deliveryID":"DE816830", 
+  194                                "type":"domestic", 
+  195                                 "packageWeightlbs":40 ,
+  196                                 "customerName": "John McCarthy",
+  197                                 "deliveryDate":new Date("Aug 02, 2024"), 
+  198                                 "deliveryTime":"09:30", 
+  199                                 "deliveryAddress":{ "streetNo": "4A", "street":"Marino Mart", "area":"Fairview", "city":"Dublin", "pcode": 3},
+  200                                 "deliverycharge": 15.00,
+  201                                 "kmsTravelled": 3.5
+  202                              },
+  203                           {"deliveryID":"DE814570", 
+  204                                "type":"domestic", 
+  205                                 "packageWeightlbs":14.5 , 
+  206                                 "customerName": "Anna Dempsey",
+  207                                 "deliveryDate":new Date("Aug 02, 2024"), 
+  208                                 "deliveryTime":"10:30", 
+  209                                 "deliveryAddress":{ "streetNo": 145, "street":"Main Street", "area":"Swords", "city":"Co. Dublin"},
+  210                                 "deliverycharge": 30.00,
+  211                                 "kmsTravelled": 9.5
+  212                              },
+  213                           {"deliveryID":"DE8199870", 
+  214                                 "type":"commercial", 
+  215                                 "packageWeightlbs":120 , 
+  216                                 "customerName": "Aer Lingus",
+  217                                 "deliveryDate":new Date("Aug 02, 2024"), 
+  218                                 "deliveryTime":"11:00", 
+  219                                 "deliveryAddress":{ "street":"Hangar 1", "area":"Dublin Airport", "city":"Dublin"},
+  220                                 "deliverycharge": 60.00,
+  221                                 "kmsTravelled": 6.5
+  222                              },
+  223                           {"deliveryID":"DE81998956", 
+  224                                 "type":"commercial", 
+  225                                 "packageWeightlbs":50 , 
+  226                                 "customerName": "Beaumont Hospital",
+  227                                 "deliveryDate":new Date("Aug 02, 2024"), 
+  228                                 "deliveryTime":"16:00", 
+  229                                 "deliveryAddress":{ "street":"Beaumont Road", "area":"Beaumont", "city":"Dublin","pcode": 9},
+  230                                 "deliverycharge": 50.00,
+  231                                 "kmsTravelled": 4.5
+  232                              }]
+  233  });
+  234  db.fastway.insertOne( 
+  235   { "_id": 123336, 
+  236  "driver":"Heather Brodrick" , 
+  237  "yearsService":12,
+  238  "email":"hbrodrick@gmail.com",
+  239  "mobileNo":"087123456",
+  240  "vehicle":{"model":" Ford Transit","type":"cargo", "roofHeight":"high","LengthInches":253.8, "cubicCapacity": 382, "weightLimit_lbs":8670},
+  241  "reg":"161D12121",
+  242  "preferredDeliveryLocations":["Tallaght", "Terenure", "Crumlin", "Walkinstown"],
+  243  "driverAddress":{ "streetNo": 134, "street":"The Heath", "area":"Greenhills", "city":"Dublin", "postCode":24},
+  244  "deliveries": [{"deliveryID":"DE915830", 
+  245                                "type":"domestic", 
+  246                                 "packageWeightlbs":10 ,
+  247                                 "customerName": "Albert Reynolds",
+  248                                 "deliveryDate":new Date("Aug 01, 2024"), 
+  249                                 "deliveryTime":"14:30", 
+  250                                 "deliveryAddress":{ "streetNo": 19, "street":"Hazelbrook", "area":"Walkinstown", "city":"Dublin"},
+  251                                 "deliverycharge": 20.00,
+  252                                 "kmsTravelled": 5.5
+  253                              },
+  254                           {"deliveryID":"DE915870", 
+  255                                "type":"domestic", 
+  256                                 "packageWeightlbs":10 , 
+  257                                 "customerName": "Amy Heaslip",
+  258                                 "deliveryDate":new Date("Aug 01, 2024"), 
+  259                                 "deliveryTime":"15:30", 
+  260                                 "deliveryAddress":{ "streetNo": 145, "street":"Main Street", "area":"Tallaght", "city":"Dublin"},
+  261                                 "deliverycharge": 20.00,
+  262                                 "kmsTravelled": 4.5
+  263                              },
+  264                           {"deliveryID":"DE999870", 
+  265                                 "type":"commercial", 
+  266                                 "packageWeightlbs":100 , 
+  267                                 "customerName": "Tecno Fabrication",
+  268                                 "deliveryDate":new Date("Aug 01, 2024"), 
+  269                                 "deliveryTime":"15:50", 
+  270                                 "deliveryAddress":{ "streetNo": 45, "street":"Belgard Business Centre", "area":"Tallaght", "city":"Dublin"},
+  271                                 "deliverycharge": 60.00,
+  272                                 "kmsTravelled": 2.5
+  273                              },
+  274                           {"deliveryID":"DE9998970", 
+  275                                 "type":"commercial", 
+  276                                 "packageWeightlbs":150 , 
+  277                                 "customerName": "BMW Car Sales",
+  278                                 "deliveryDate":new Date("Aug 01, 2024"), 
+  279                                 "deliveryTime":"16:15", 
+  280                                 "deliveryAddress":{ "streetNo": 34, "street":"Grenhills Road", "area":"Tallaght", "city":"Dublin"},
+  281                                 "deliverycharge": 50.00,
+  282                                 "kmsTravelled": 3.5
+  283                              }]
+  284  }); " > lab5.txt
+  285  ls
+  286  git status
+  287  git config
+  288  git --ver
+  289  git --versiob
+  290  git --version
+  291  git config --global user.name
+  292  git config --global user.email
+  293  git remote -v
+  294  git auth status
+  295  gh auth status
+  296  gh auth login
+  297  gh auth status
+  298  git config --global user.email
+  299  git config --global user.name
+  300  mkdir devops/CA1
+  301  mkdir devops
+  302  cd devops/
+  303  mkdir CA1
+  304  cd CA1/
+  305  cd ..
+  306  git config --global user.email "87186926+Sl0wYx@users.noreply.github.com"
+  307  git config --global user.name "Sl0wYx"
+  308  git config --global user.email
+  309  gh auth status
+  310  gh repo create ca-text --public
+  311  gh repo clone Sl0wYx/ca-test
+  312  gh repo clone Sl0wYx/ca-text
+  313  cd ca-text
+  314  echo "Hello Github" > test.txt
+  315  git add test.txt
+  316  git commit -m "Inital commit"
+  317  git push
+  318  gh repo view
+  319  gh issue create --titile 'Test issue" --body "Testing github CLI"
+  320  gh issue create --title 'Test issue" --body "Testing github CLI"
+  321  gh issue create --title "Test issue" --body "Testing github CLI"
+  322  gh issue list
+  323  gh repo delete Sl0wYx/ca-test --yes
+  324  gh repo delete Sl0wYx/ca-text --yes
+  325  gh auth status
+  326  git config --global user.email
+  327  ls
+  328  cd devops/
+  329  ls
+  330  rm ca-taxt
+  331  rm ca-text
+  332  rmdir ca-text
+  333  rm -d ca-text
+  334  cd ca1
+  335  cd CA1/
+  336  git clone github.com/pearse1104/CA1-CLOUD
+  337  git clone https://github.com/pearse1104/CA1-CLOUD.git
+  338  cd CA1-CLOUD/
+  339  LS
+  340  ls
+  341  bash user.sh
+  342  git remote set-url origin https://github.com/Sl0wYx/devopsCA1cloud.git
+  343  git status
+  344  git add .
+  345  git status
+  346  git push origin main
+  347  ls
+  348  git status
+  349  git push origin main
+  350  git commit -m "Add my id"
+  351  git push origin main
+  352  cd ..
+  353  git clone https://github.com/pearse1104/X00228801.git
+  354  cd X00228801/
+  355  ls
+  356  copy ../CA1-CLOUD/user.sh .
+  357  cp ../CA1-CLOUD/user.sh .
+  358  ls
+  359  bash user.sh 
+  360  git status
+  361  git add .
+  362  git commit -m "Add two files"
+  363  git push origin main
+  364  git switch -c myCloudBranch
+  365  nano myID.txt
+  366  git add .
+  367  git commit -m "Second Version"
+  368  git status
+  369  git push origin myCloudBranch
+  370  git branch main
+  371  git switch main
+  372  git merge myCloudBranch
+  373  history > history.txt
+  374  git add .
+  375  git status
+  376  git push origin main
+  377  git commit -m "Add history"
+  378  git push origin main
+  379  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  380  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  381  ocker exec -it cassandra-lab cqlsh
+  382  docker exec -it cassandra-lab cqlsh
+  383  UPDATE songs_by_artist SET duration_seconds = 248
+  384  WHERE artist = 'Daft Punk' AND release_year = 2013 AND song_title = 'Get Lucky';
+  385  docker exec -it cassandra-lab cqlsh
+  386  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  387  docker ps
+  388  docker ps -a
+  389  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  390  docker up2ac43
+  391  docker up 2ac43
+  392  docker --help
+  393  docker start 2ac43
+  394  docker up 2ac43
+  395  docker ps -a
+  396  docker start 1582ac
+  397  docker exec -it cassandra-lab cqlsh
+  398  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  399  docker exec -it cassandra-lab cqlsh
+  400  docker start 1582ac
+  401  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  402  docker ps -a
+  403  docker start 13967
+  404  docker exec -it cassandra-lab cqlsh
+  405  ls
+  406  cd devops/
+  407  ls
+  408  mkdir week10
+  409  ls week10/
+  410  cd week10/
+  411  ls
+  412  tar xvf doc.tar
+  413  ls
+  414  cd docker-bash/
+  415  docker build -t bash
+  416  docker build -t bash .
+  417  docker run -t bash
+  418  cd ..
+  419  ls
+  420  cd docker-your-bash
+  421  ls
+  422  cd week10
+  423  ls
+  424  cd ..
+  425  ls
+  426  cd docker-bash
+  427  ls
+  428  nano dockerfile
+  429  cd ..
+  430  cd docker-yout
+  431  cd docker-your-bash/
+  432  ls
+  433  nano dockerfile
+  434  cp dockerfile ut-bash.Dockerfile
+  435  ls
+  436  rm dockerfile 
+  437  docker build -t bash 
+  438  docker build -t bash .
+  439  docker build --file ur-bash -t bash . 
+  440  docker build --file ur-bash.Dockerfile -t bash . 
+  441  ;s
+  442  ls
+  443  mv ut-bash.Dockerfile ur-bash.Dockerfile
+  444  docker build --file ur-bash.Dockerfile -t bash . 
+  445  nano ur-bash.Dockerfile 
+  446  docker build --file ur-bash.Dockerfile -t bash . 
+  447  docker run --file ur-bash.Dockerfile -t bash . 
+  448  docker run --file ur-bash.Dockerfile -t bash
+  449  docker run -t bash
+  450  ls
+  451  cd ..
+  452  ls
+  453  cd docker-py2test
+  454  docker --help
+  455  ls
+  456  doccat dockerfile 
+  457  cat dockerfile 
+  458  docker build -t bash .
+  459  docker run -t bash
+  460  cd ..
+  461  cd docker-py3test/
+  462  ls
+  463  nano dockerfile
+  464  docker run -t bash
+  465  docker build -t bash .
+  466  nano dockerfile
+  467  docker build -t bash .
+  468  docker run -t bash
+  469  nano dockerfile
+  470  docker build -t bash .
+  471  docker run -t bash
+  472  docker run -t fedora bash
+  473  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
+  474  couchbase:lates
+  475  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210 couchbase:latest
+  476  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u
+  477  Administrator -P password --scope inventory --collection hotel
+  478  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  479  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Administrator -P 3kAMM0NG --scope inventory --collection hotel
+  480  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
+  481  Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' \-U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  482  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  483  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Administrator -P 3kAMM0NG --scope inventory --collection hotel
+  484  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}'-U couchbase://localhost/travel-sample -u Administrator -P 3kAMM0NG --scope inventory --collection hotel
+  485  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}'--mode upsert -U couchbase://localhost/travel-sample -u Administrator -P 3kAMM0NG --scope inventory --collection hotel
+  486  docker exec -i cb-lab cbc rm hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}'-U couchbase://localhost/travel-sample -u Administrator -P 3kAMM0NG --scope inventory --collection hotel
+  487  docker exec -i cb-lab cbc create promo_dublin_flash -V '{"discount":"20%","valid_city":"Dublin"}' --expiry 60 -U couchbase://localhost/travel-sample -u Administrator -P 3kAMM0NG --scope inventory --
+  488  collection hotel
+  489  docker exec -i cb-lab cbc create promo_dublin_flash -V '{"discount":"20%","valid_city":"Dublin"}' --expiry 60 -U couchbase://localhost/travel-sample -u Administrator -P 3kAMM0NG --scope inventory --collection hotel
+  490  docker exec -it cb-lab cbc cat promo_dublin_flash -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  491  docker exec -it cb-lab cbc cat promo_dublin_flash -U couchbase://localhost/travel-sample -u Administrator -P 3kAMM0NG --scope inventory --collection hotel
+  492  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  493  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P 3kAMM0NG --scope inventory --collection hotel
+  494  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P 3kAMM0NG
+  495  docker exec -it cb-lab cbq -u Administrator -p 3kAMM0NG -s "SELECT name FROM \`travel-sample\`.inventory.hotel WHERE city = 'Dublin';"
+  496  docker rm -f cb-lab
+  497  dnf --help
+  498  docker --help
+  499  docker run -it fedora bash
+  500  git clone https://github.com/pearse1104/devopsCA2q1.git
+  501  cd devopsCA2q1/
+  502  ls
+  503  git remote add origin https://github.com/Sl0wYx/DevOpsCA2q1.git
+  504  gir remote remove origin
+  505  git remote change origin https://github.com/Sl0wYx/DevOpsCA2q1.git
+  506  git remote remove origin
+  507  git remote add origin https://github.com/Sl0wYx/DevOpsCA2q1.git
+  508  ls
+  509  mkdir .github/workflows
+  510  mkdir .github
+  511  mkdir .github/workdlows
+  512  mkdir .github/workflows
+  513  mv cicd.yml .github/workflows
+  514  ls
+  515  cd add .github/workflows
+  516  git add .github/workflows
+  517  git status
+  518  git commit -m "Add workflow"
+  519  git push origin main
+  520  nano index.html 
+  521  git status
+  522  git add .
+  523  git status
+  524  git commit -m "Add html file"
+  525  git push origin main
+  526  git pull
+  527  git pull origin main
+  528  git confix pull.rebase false
+  529  git config pull.rebase false
+  530  git pull origin main
+  531  l
+  532  ls
+  533  git status
+  534  nano index.html 
+  535  git status
+  536  git push origin main
+  537  nano index.html 
+  538  git push origin main
+  539  git status
+  540  git add .
+  541  git commit "fix pages error"
+  542  git commit -m "fix pages error"
+  543  git push origin main
+  544  whoami > Me.txt
+  545  history > History.txt
+  546  git add .
+  547  git commit -m "Add me.txt and history.txt"
+  548  git push origin main
+  549  cd ..
+  550  git clone https://github.com/pearse1104/devopsCA2q2.git
+  551  cd devopsca2q2
+  552  cd DevOpsCA2q2
+  553  cd devopsCA2q2
+  554  ls
+  555  mkdir .github
+  556  mkdir .github/workflows
+  557  mv bash-ci.yml .github/workflows
+  558  nano bash-ci.yml .github/workflows
+  559  nano .github/workflows/bash-ci.yml
+  560  git remote remove origin
+  561  git remote add origin https://github.com/Sl0wYx/DevOpsCA2q2.git
+  562  git status
+  563  nano .github/workflows/bash-ci.yml
+  564  ls
+  565  git add .github/workflows
+  566  git status
+  567  git add bash-ci.yml
+  568  git push origin main
+  569  git status
+  570  git commit -m "Fix workflow path"
+  571  git push origin main
+  572  nano hello.sh
+  573  git status
+  574  git add hello.sh
+  575  git commit -m 'Test .sh file change'
+  576  git push origin main
+  577  nano hello.sh
+  578  git add hello.sh
+  579  git commit -m 'hello.sh fix'
+  580  git push origin main
+  581  git switch -c bash-ci
+  582  nano hello.sh
+  583  git add .
+  584  git commit 'Test bash-c1 branch'
+  585  git commit -m 'Test bash-c1 branch'
+  586  git push origin main
+  587* git pull origin mai
+  588  git config pull.rebase merge
+  589  git pull origin main
+  590  git config pull.rebase false
+  591  git pull origin main
+  592  git push origin main
+  593  git push origin bash-ci
+  594  git status
+  595  nano hello.sh
+  596  git add .
+  597  git commit -m 'Test 2 bash-c1 branch'
+  598  git push origin bash-ci
+  599  git switch main
+  600  git merge bash-ci
+  601  git status
+  602  git push origin main
+  603  whoami > Me.txt
+  604  history > History.txt
