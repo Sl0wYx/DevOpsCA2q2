@@ -1,4 +1,9 @@
-
+name: Bash change tracker
+on:
+  push: 
+    branches: [ main ]
+    paths:
+      - "**.sh"
 
 jobs:
   ci-bash:
